@@ -4,6 +4,6 @@ MINING.BITCOIN.CZ
 
 user:  JULIETPAPA
 
-password:  DELTAALPHADELTAYANKEE987l
+password enter:  DELTAALPHADELTAYANKEE987; then type lowercase letter "L"; ENTER
 
 *please do not change the user or password settings
